@@ -54,7 +54,8 @@ install_system_packages() {
         make \
         libmosquitto-dev \
         git \
-        build-essential
+        build-essential \
+        cmake
 }
 
 # Ensure Python packages
