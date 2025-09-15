@@ -1,0 +1,26 @@
+[
+{
+  "directory": "/home/surya/NTMC_Assignment/build",
+  "command": "/usr/bin/g++  -I/home/surya/NTMC_Assignment/include -g -std=c++17 -Wall -Wextra -O2 -o CMakeFiles/auth_demo.dir/_cpp/crypto_utils.cpp.o -c /home/surya/NTMC_Assignment/_cpp/crypto_utils.cpp",
+  "file": "/home/surya/NTMC_Assignment/_cpp/crypto_utils.cpp",
+  "output": "CMakeFiles/auth_demo.dir/_cpp/crypto_utils.cpp.o"
+},
+{
+  "directory": "/home/surya/NTMC_Assignment/build",
+  "command": "/usr/bin/g++  -I/home/surya/NTMC_Assignment/include -g -std=c++17 -Wall -Wextra -O2 -o CMakeFiles/auth_demo.dir/_cpp/node.cpp.o -c /home/surya/NTMC_Assignment/_cpp/node.cpp",
+  "file": "/home/surya/NTMC_Assignment/_cpp/node.cpp",
+  "output": "CMakeFiles/auth_demo.dir/_cpp/node.cpp.o"
+},
+{
+  "directory": "/home/surya/NTMC_Assignment/build",
+  "command": "/usr/bin/g++  -I/home/surya/NTMC_Assignment/include -g -std=c++17 -Wall -Wextra -O2 -o CMakeFiles/auth_demo.dir/_cpp/registration_centre.cpp.o -c /home/surya/NTMC_Assignment/_cpp/registration_centre.cpp",
+  "file": "/home/surya/NTMC_Assignment/_cpp/registration_centre.cpp",
+  "output": "CMakeFiles/auth_demo.dir/_cpp/registration_centre.cpp.o"
+},
+{
+  "directory": "/home/surya/NTMC_Assignment/build",
+  "command": "/usr/bin/g++  -I/home/surya/NTMC_Assignment/include -g -std=c++17 -Wall -Wextra -O2 -o CMakeFiles/auth_demo.dir/src/main.cpp.o -c /home/surya/NTMC_Assignment/src/main.cpp",
+  "file": "/home/surya/NTMC_Assignment/src/main.cpp",
+  "output": "CMakeFiles/auth_demo.dir/src/main.cpp.o"
+}
+]

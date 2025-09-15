@@ -1,0 +1,12 @@
+Metadata-Version: 2.4
+Name: crypto_protocol
+Version: 0.1.0
+Summary: Python bindings for a C++ crypto protocol simulation
+Author: NTMC
+Requires-Python: >=3.7
+Dynamic: author
+Dynamic: description
+Dynamic: requires-python
+Dynamic: summary
+
+This package provides Python bindings for the C++ implementation of a secure communication protocol.

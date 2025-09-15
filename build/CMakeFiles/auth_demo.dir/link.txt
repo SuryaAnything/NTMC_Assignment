@@ -1,0 +1,1 @@
+/usr/bin/g++ -g CMakeFiles/auth_demo.dir/_cpp/crypto_utils.cpp.o CMakeFiles/auth_demo.dir/_cpp/node.cpp.o CMakeFiles/auth_demo.dir/_cpp/registration_centre.cpp.o CMakeFiles/auth_demo.dir/src/main.cpp.o -o auth_demo  /usr/lib/x86_64-linux-gnu/libssl.so /usr/lib/x86_64-linux-gnu/libcrypto.so 

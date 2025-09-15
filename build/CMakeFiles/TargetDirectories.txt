@@ -1,0 +1,3 @@
+/home/surya/NTMC_Assignment/build/CMakeFiles/auth_demo.dir
+/home/surya/NTMC_Assignment/build/CMakeFiles/edit_cache.dir
+/home/surya/NTMC_Assignment/build/CMakeFiles/rebuild_cache.dir

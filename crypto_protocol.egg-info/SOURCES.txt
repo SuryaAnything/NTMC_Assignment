@@ -1,0 +1,16 @@
+MANIFEST.in
+pyproject.toml
+setup.py
+_cpp/crypto_utils.cpp
+_cpp/node.cpp
+_cpp/registration_centre.cpp
+bind/bindings.cpp
+crypto_protocol.egg-info/PKG-INFO
+crypto_protocol.egg-info/SOURCES.txt
+crypto_protocol.egg-info/dependency_links.txt
+crypto_protocol.egg-info/not-zip-safe
+crypto_protocol.egg-info/top_level.txt
+include/crypto_utils.h
+include/engine.h
+include/node.h
+include/registration_centre.h
